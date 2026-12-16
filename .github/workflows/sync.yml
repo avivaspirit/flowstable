@@ -57,17 +57,10 @@ jobs:
           echo "All push attempts failed"
           exit 1
 
-      - name: Deploy to Vercel
-        if: success() && (steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch')
-        continue-on-error: true
-        env:
-          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
-        run: |
-          if [ -z "$VERCEL_TOKEN" ]; then
-            echo "VERCEL_TOKEN not set, skipping deploy"
-            exit 0
-          fi
-          npm install -g vercel@54
-          mkdir -p .vercel
-          printf '{"projectId":"prj_2trHWuS475O0c3xw9pkebgt7usqF","orgId":"team_8uqgWTBz1wwwzzkN0sTWCahx","projectName":"flowstable"}' > .vercel/project.json
-          VERCEL_TOKEN="$VERCEL_TOKEN" vercel deploy --prod --yes --archive=tgz
+      # Deploy is handled by Vercel's Git integration (project linked to
+      # avivaspirit/flowstable @ main). Every push to main triggers a production
+      # deploy on Vercel's side. The old `vercel deploy` step relied on a
+      # VERCEL_TOKEN secret that cannot be created via API and kept expiring —
+      # the same failure silently killed fengshuibalance deploys for ~2 months
+      # (Oct 22 → Dec 15, 2026). Do NOT re-add a CLI deploy step without a
+      # durable, scoped token.

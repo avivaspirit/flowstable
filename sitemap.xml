@@ -1,40 +1,222 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://flowstable.net/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://flowstable.net/flow-society</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://flowstable.net/about</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://flowstable.net/articles</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://flowstable.net/reels</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://flowstable.net/guests</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://flowstable.net/reels/brand-and-brain</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://flowstable.net/assets/photos/reels/brand-and-brain.jpg</video:thumbnail_loc>
+      <video:title>ไวน์ขวดเดียวกัน $5 กับ $90 ต่างกันยังไง?</video:title>
+      <video:description>จริงๆ แล้วเราชอบไวน์แก้วไหนกันแน่ 🍷 ตอนไปฟังหมอแพทกับพี่บุ๋มบุญย์คุยกันเรื่องแบรนด์ มีอยู่การทดลองนึงที่ชอบมาก เค้าให้คนชิมไวน์ไปด้วย สแกนสมองไปด้วย บอกราคาตั้งแต่ 5 ถึง 90 เหรียญ พอบอกว่าแพงขึ้น ความรู้สึกตอนชิมก็เปลี่ยนไปด้วย แต่บางแก้วที่บอกราคาต่างกัน จริงๆ แล้วเป็นไวน์ตัวเดียวกัน 🍷 #FlowsTable #FlowToGrow #Branding #สมอง #พฤติกรรมผู้บริโภค</video:description>
+      <video:content_loc>https://pub-1cdf79338fde4993b0c0d2a921e879b5.r2.dev/social/flowstable/reels/FT01-5cd3762cecf2.mp4</video:content_loc>
+      <video:duration>57</video:duration>
+      <video:publication_date>2026-11-27T12:00:00+07:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://flowstable.net/reels/vibe-coding-30-days</loc>
+    <lastmod>2026-07-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://flowstable.net/assets/photos/reels/vibe-coding-30-days.jpg</video:thumbnail_loc>
+      <video:title>หัด Vibe Code จากศูนย์ 30 วัน ทำอะไรได้บ้าง?</video:title>
+      <video:description>ที่เริ่มหัด Vibe Code ส่วนนึงเพราะกลัวตามคนอื่นไม่ทันครับ เปิด Facebook ทีไรก็เห็นคนทำแอป ทำเว็บกันเต็มไปหมด ส่วนเราแค่เห็นจอดำๆ ของ Terminal ก็กลัวแล้ว พอลองทำเอง 30 วัน เจอคำถามง่ายๆ อย่างเว็บนี้จะเน้นให้สวย หรือให้คนเสิร์ชเจอง่าย เออ เราอยากได้อะไรกันแน่ ตอนแรกคิดว่าเดี๋ยวค่อยแก้เอาก็ได้ พอแก้ไปเรื่อยๆ อารมณ์เหมือนสร้างบ้านไปแล้วค่อยกลับมาแก้เสาเข็ม #FlowsTable #FlowToGrow #VibeCoding #AI #เรียนรู้ด้วยตัวเอง</video:description>
+      <video:content_loc>https://pub-1cdf79338fde4993b0c0d2a921e879b5.r2.dev/social/flowstable/reels/FT02-4616b8f84026.mp4</video:content_loc>
+      <video:duration>58</video:duration>
+      <video:publication_date>2026-07-02T12:00:00+07:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://flowstable.net/reels/dress-and-identity</loc>
+    <lastmod>2025-11-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://flowstable.net/assets/photos/reels/dress-and-identity.jpg</video:thumbnail_loc>
+      <video:title>อยากเป็นคนแบบไหน แต่งตัวให้เหมือนคนนั้น</video:title>
+      <video:description>นั่งคุยกับพี่จิงไป 5 ชั่วโมงกว่า มีทั้งเรื่องทำธุรกิจ เรื่องดูแลคน พอกลับมาเขียน เรื่องแรกที่นึกถึงดันเป็นเรื่องแต่งตัว “อยากเป็นคนแบบไหน แต่งตัวให้เหมือนคนนั้น” ชอบตรงที่พรุ่งนี้เช้าก็ลองได้เลย เปิดตู้เสื้อผ้าตัวเองนี่แหละ #FlowsTable #FlowToGrow #พี่จิง #การแต่งตัว #พัฒนาตัวเอง</video:description>
+      <video:content_loc>https://pub-1cdf79338fde4993b0c0d2a921e879b5.r2.dev/social/flowstable/reels/FT03-080bd52acc6f.mp4</video:content_loc>
+      <video:duration>45</video:duration>
+      <video:publication_date>2025-11-03T12:00:00+07:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://flowstable.net/reels/customer-chat-before-automation</loc>
+    <lastmod>2026-07-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://flowstable.net/assets/photos/reels/customer-chat-before-automation.jpg</video:thumbnail_loc>
+      <video:title>ถ้า AI ตอบแทนหมด เราจะพลาดอะไร?</video:title>
+      <video:description>ไปงาน n8n ฟังเรื่อง AI มา เรื่องที่ชอบเป็นพิเศษคือพี่เบ้นซ์ยังตอบแชทลูกค้าเอง คนถามกันว่าใช้ Model ไหนดี ต้องจ่าย Premium มั้ย พี่เบ้นซ์ Benz Arnun กลับเล่าว่าเวลาเข้าไปตอบเอง ได้รู้อะไรจากลูกค้าเยอะมาก อย่างไอเดียที่เอาไปทำ Bootcamp ก็มาจากการคุยกันในแชทนี่แหละ ถ้าให้ AI ตอบตั้งแต่วันแรก พี่เบ้นซ์จะได้อ่านคำถามพวกนั้นมั้ยนะ #FlowsTable #FlowToGrow #BenzArnun #AI #ลูกค้าสัมพันธ์</video:description>
+      <video:content_loc>https://pub-1cdf79338fde4993b0c0d2a921e879b5.r2.dev/social/flowstable/reels/FT04-d7f7d78a4520.mp4</video:content_loc>
+      <video:duration>45</video:duration>
+      <video:publication_date>2026-07-11T12:00:00+07:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://flowstable.net/reels/conviction-and-hesitation</loc>
+    <lastmod>2025-11-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://flowstable.net/assets/photos/reels/conviction-and-hesitation.jpg</video:thumbnail_loc>
+      <video:title>ทำไมยิ่งรู้เยอะ ยิ่งไม่กล้า?</video:title>
+      <video:description>“บางทีเรารู้มากเกินไป... จนกลัวเกินไป” พี่มี่ ทิวา พูดประโยคนี้ขึ้นมาแล้วทั้งโต๊ะเงียบ ตอนนั้นคุยกันเรื่องหุ้น แต่ฟังไปฟังมานึกถึงคนที่มีโปรเจกต์อยากทำ มีเพื่อนพร้อมช่วย หาข้อมูลไว้เยอะมาก แล้วก็ยังไม่ได้เริ่มซักที จะว่าไป เรากำลังหาข้อมูลเพิ่ม หรือกำลังหาเหตุผลไว้เลื่อนอีกนิดนึงนะ #FlowsTable #FlowToGrow #พี่มี่ทิวา #Conviction #การตัดสินใจ</video:description>
+      <video:content_loc>https://pub-1cdf79338fde4993b0c0d2a921e879b5.r2.dev/social/flowstable/reels/FT05-ddb4859805b5.mp4</video:content_loc>
+      <video:duration>44</video:duration>
+      <video:publication_date>2025-11-13T12:00:00+07:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://flowstable.net/reels/solopreneur-community</loc>
+    <lastmod>2026-01-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://flowstable.net/assets/photos/reels/solopreneur-community.jpg</video:thumbnail_loc>
+      <video:title>ทำธุรกิจคนเดียว ต้องคิดคนเดียวไหม?</video:title>
+      <video:description>ฟังพี่เบ้นซ์เล่าเรื่องคอร์สสอนทำธุรกิจคนเดียวแล้วแอบยิ้ม พี่เบ้นซ์ชวนคนที่กำลังทำธุรกิจคนเดียวมาอยู่ใน Community เดียวกัน คอยช่วยกันเชียร์ พอทำขั้นแรกได้ เออ ไหนๆ ก็ทำอันนี้ได้แล้ว อันต่อไปที่ยากกว่าเดิมอีกหน่อยก็น่าจะทำได้นะ เก็บมาจากมื้อที่ได้นั่งคุยกับพี่ทอย DataRockie และพี่เบ้นซ์ Benz Arnun ครับ 🧡 #FlowsTable #FlowToGrow #DataRockie #BenzArnun #Solopreneur</video:description>
+      <video:content_loc>https://pub-1cdf79338fde4993b0c0d2a921e879b5.r2.dev/social/flowstable/reels/FT06-9e1b0a5f5cde.mp4</video:content_loc>
+      <video:duration>49</video:duration>
+      <video:publication_date>2026-01-29T12:00:00+07:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://flowstable.net/reels/amor-fati</loc>
+    <lastmod>2026-06-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://flowstable.net/assets/photos/reels/amor-fati.jpg</video:thumbnail_loc>
+      <video:title>Amor Fati · คลิปวันเกิดปีที่ 25 ถ้าดูแค่ครึ่งแรก…</video:title>
+      <video:description>ตอนพี่เบ้นซ์เปิดคลิปวันเกิดอายุ 25 ให้ดู น้ำตาซึมไปด้วยเลย ในคลิปพี่เบ้นซ์นั่งร้องไห้ ช่วงนั้นสุขภาพก็แย่ ธุรกิจที่ทำอยู่ก็ทยอยปิดไปทีละอย่าง นึกว่าจบแค่นั้น ปรากฏว่าพี่เบ้นซ์กลับมาเปิดครึ่งหลังให้ดูต่อ ในคลิปเค้าขอให้ชีวิตหลังจากนี้ค่อยๆ ดีขึ้น ให้ตัวเองหาทางกลับมาได้ แล้วคนที่ยืนเปิดคลิปให้เราดูในงาน The Philosophy of Building ก็คือพี่เบ้นซ์ในวัย 30 ที่ทำได้แล้วจริงๆ 🧡 #FlowsTable #FlowToGrow #BenzArnun #AmorFati #เรื่องเล่าชีวิต</video:description>
+      <video:content_loc>https://pub-1cdf79338fde4993b0c0d2a921e879b5.r2.dev/social/flowstable/reels/FT07-ebce743d5fc7.mp4</video:content_loc>
+      <video:duration>45</video:duration>
+      <video:publication_date>2026-06-21T12:00:00+07:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://flowstable.net/reels/best-seller-award-service</loc>
+    <lastmod>2025-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://flowstable.net/assets/photos/reels/best-seller-award-service.jpg</video:thumbnail_loc>
+      <video:title>ขายดีจนได้รางวัล ทำไมไม่ไปรับเอง?</video:title>
+      <video:description>พี่มี่เปิดรูปเก่าให้ดู คนมอบรางวัลในรูปคือพี่ป้อมที่นั่งอยู่กับเรานี่แหละ คนรับรางวัลคือคุณแม่พี่มี่ อุ้มลูกพี่มี่ที่ตอนนั้นยังไม่ถึงขวบไปด้วย แล้วพี่มี่ที่ได้รางวัลไปไหน? ช่วงนั้นพี่มี่ขายคอมมือสอง บางวันขายได้ 30 เครื่อง วันรับรางวัลก็ขายดีจนต้องออกไปส่งคอมให้ลูกค้า เลยให้คุณแม่ไปรับแทน พี่ป้อมเป็นคนมอบรางวัลแท้ๆ แต่เพิ่งรู้เรื่องนี้พร้อมกันกับพวกเรา #FlowsTable #FlowToGrow #พี่มี่ทิวา #งานบริการ #เรื่องเล่าธุรกิจ</video:description>
+      <video:content_loc>https://pub-1cdf79338fde4993b0c0d2a921e879b5.r2.dev/social/flowstable/reels/FT08-a851b403f93e.mp4</video:content_loc>
+      <video:duration>59</video:duration>
+      <video:publication_date>2025-11-19T12:00:00+07:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://flowstable.net/reels/yoguruto-kitchen-to-franchise</loc>
+    <lastmod>2025-11-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://flowstable.net/assets/photos/reels/yoguruto-kitchen-to-franchise.jpg</video:thumbnail_loc>
+      <video:title>จากครัวที่บ้าน สู่ 200 กว่าสาขา</video:title>
+      <video:description>ถ้าให้เลือกที่เปิดร้านในห้างแถวบ้าน เราน่าจะพอนึกออกว่าชั้นไหน มุมไหน คนเดินเยอะ แต่ถ้าเราเดินเซ็นทรัลพระราม 3 มาตลอด แล้วต้องไปเลือกที่เปิดร้านในอีสต์วิลล์ล่ะ? พี่นิว Yoguruto ยกตัวอย่างนี้ตอนเล่าว่าทำไมถึงขยายสาขาแบบแฟรนไชส์ บางทีเราไปยืนดูทั้งวัน ก็สู้คนที่เดินห้างนั้นมาตลอดไม่ได้ จากที่เริ่มลองทำโยเกิร์ตกันในครัวที่บ้าน ตอนที่คุยกันมี 200 กว่าสาขาแล้ว 🥛 #FlowsTable #FlowToGrow #Yoguruto #แฟรนไชส์ #ธุรกิจอาหาร</video:description>
+      <video:content_loc>https://pub-1cdf79338fde4993b0c0d2a921e879b5.r2.dev/social/flowstable/reels/FT09-d3f7e462b329.mp4</video:content_loc>
+      <video:duration>55</video:duration>
+      <video:publication_date>2025-11-05T12:00:00+07:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://flowstable.net/reels/panpuri-sammakorn-hotel-lease</loc>
+    <lastmod>2026-03-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://flowstable.net/assets/photos/reels/panpuri-sammakorn-hotel-lease.jpg</video:thumbnail_loc>
+      <video:title>สร้างโรงแรม ทำไมเลือกเช่าที่ดิน?</video:title>
+      <video:description>ที่ดินหลักพันล้านที่หัวหิน ถ้าเอามาทำโรงแรม คิดว่าจะมีกี่ห้องครับ เคสที่พี่ๆ เล่าให้ฟัง มี 20 ห้อง พี่โมทย์ PAÑPURI กับพี่ตรี สัมมากร เล่าให้ฟังว่า แปลงนี้สร้างได้แค่ 2,000 ตร.ม. ถ้าซื้อที่ทั้งแปลง รายได้จากห้องพัก 20 ห้องต้องมาจ่ายค่าที่ดินด้วย พอลองนึกว่าต้องขายห้องพักกี่คืนถึงจะได้ค่าที่คืน ก็พอเข้าใจเลยว่าทำไมพี่ๆ ถึงเลือกเช่าระยะยาว #FlowsTable #FlowToGrow #อสังหาริมทรัพย์ #Leasehold #ธุรกิจโรงแรม</video:description>
+      <video:content_loc>https://pub-1cdf79338fde4993b0c0d2a921e879b5.r2.dev/social/flowstable/reels/FT10-c3cdbe598f2d.mp4</video:content_loc>
+      <video:duration>58</video:duration>
+      <video:publication_date>2026-03-16T12:00:00+07:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://flowstable.net/reels/sports-creator-retention-edit</loc>
+    <lastmod>2026-06-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://flowstable.net/assets/photos/reels/sports-creator-retention-edit.jpg</video:thumbnail_loc>
+      <video:title>ตัดคลิปยังไง ให้คนดูต่อ?</video:title>
+      <video:description>บางเรื่องหาข้อมูลมาตั้งนาน จะตัดทิ้งก็เสียดาย วันก่อนได้นั่งคุยกับคนทำช่องกีฬาใน YouTube 2 คน บอลนัดเดียวคุยต่อได้ตั้งแต่เรื่องในสนาม ธุรกิจ ไปจนถึงการเมือง พอลงคลิปไปแล้วเค้าจะกลับมาดูว่าคนเริ่มออกตรงไหน ช่วงไหนที่คนยังดูต่อ ชอบมุมนี้มาก บางเรื่องเราหาข้อมูลมาอย่างดีแล้ว แค่เก็บไว้เล่าในคลิปหน้าก็ได้ #FlowsTable #FlowToGrow #YouTube #ตัดต่อวิดีโอ #กีฬา</video:description>
+      <video:content_loc>https://pub-1cdf79338fde4993b0c0d2a921e879b5.r2.dev/social/flowstable/reels/FT11-35f7e44bc33a.mp4</video:content_loc>
+      <video:duration>44</video:duration>
+      <video:publication_date>2026-06-13T12:00:00+07:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://flowstable.net/reels/marriage-and-letting-go</loc>
+    <lastmod>2026-10-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://flowstable.net/assets/photos/reels/marriage-and-letting-go.jpg</video:thumbnail_loc>
+      <video:title>ก่อนแต่งงาน รู้ได้ไง ว่าเขาจะเป็นแม่ที่ดี?</video:title>
+      <video:description>อยู่ดีๆ มีคนถามพี่มี่กลางโต๊ะอาหาร ก่อนแต่งงานรู้ได้ไงว่าเค้าจะเป็นแม่ที่ดีของลูก พี่มี่บอกว่าตอนนั้นยังไม่รู้หรอก ต้องมีลูกด้วยกันก่อนถึงจะรู้ พี่มี่ ทิวา เล่าว่าตอนตัดสินใจแต่งงานไม่ได้คิดอะไรซับซ้อนเลย เจอกันครั้งแรก รู้สึกว่าเค้าสวยมาก เป็นคนดี คิดในใจว่ายังไงก็ต้องคนนี้แหละ 🧡 #FlowsTable #FlowToGrow #ชีวิตคู่ #พี่มี่ทิวา #ครอบครัว</video:description>
+      <video:content_loc>https://pub-1cdf79338fde4993b0c0d2a921e879b5.r2.dev/social/flowstable/reels/FT12-8cdc42ae432b.mp4</video:content_loc>
+      <video:duration>42</video:duration>
+      <video:publication_date>2026-10-28T12:00:00+07:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://flowstable.net/reels/watchman-film-review-rest</loc>
+    <lastmod>2025-11-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://flowstable.net/assets/photos/reels/watchman-film-review-rest.jpg</video:thumbnail_loc>
+      <video:title>ดูหนังเป็นงาน พักตอนไหน?</video:title>
+      <video:description>เลิกงานแล้วเหนื่อยๆ เราก็เปิดหนังดู แต่ถ้างานอีกงานของเราคือดูหนังล่ะ 🍿 ตอนได้นั่งคุยกับเจ้าของเพจ Watchman พี่เค้าเล่าว่าเริ่มทำเพจเพราะชอบ Game of Thrones มากกก ดูแล้วอยากแกะทุกรายละเอียด พอคนตามอ่านเยอะขึ้น เลิกงานประจำมาก็ยังมีรีวิวที่ต้องเขียน สิ่งที่เคยทำเวลาพัก กลายเป็นอีกงานนึงไปเฉยเลย ดีใจที่ได้รู้ทีหลังว่าพี่เค้าเริ่มมองหางานอดิเรกใหม่ๆ แล้ว ส่วนเพจ ทำเท่าที่ไหวก็พอครับ 🧡 #FlowsTable #FlowToGrow #Watchman #รีวิวหนัง #งานอดิเรก</video:description>
+      <video:content_loc>https://pub-1cdf79338fde4993b0c0d2a921e879b5.r2.dev/social/flowstable/reels/FT13-a52b220b6e8c.mp4</video:content_loc>
+      <video:duration>53</video:duration>
+      <video:publication_date>2025-11-04T12:00:00+07:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://flowstable.net/notes/914737241717875_122156238507110108</loc>

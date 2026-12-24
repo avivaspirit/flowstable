@@ -3081,7 +3081,7 @@ nav a.nav-join:hover {
 }
 
 /* === Button type safety === */
-.footer-logo { border-radius: 8px; }
+.footer-logo { width: 48px; height: 48px; object-fit: cover; border-radius: 50%; display: block; }
 
 button { cursor: pointer; }
 
